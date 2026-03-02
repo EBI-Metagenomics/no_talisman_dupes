@@ -1,0 +1,6 @@
+- id: talisman-no-duplicate-filenames
+  name: Talisman .talismanrc duplicate filename check
+  entry: hooks/check_talisman_dupes.sh
+  language: script
+  files: ^\.talismanrc$
+  pass_filenames: false
